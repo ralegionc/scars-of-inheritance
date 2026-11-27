@@ -1,0 +1,27 @@
+== Hypotheses, 10 km ==
+H1 log parcel area                     jump -0.082  [-0.241, +0.078]  n=293,915  munis=138 (50 eq / 88 single)
+H2 parcel elongation                   jump -0.343  [-0.859, +0.173]  n=293,915  munis=138 (50 eq / 88 single)
+H3 log field area                      jump -0.055  [-0.147, +0.037]  n=174,766  munis=139 (50 eq / 89 single)
+H4 agri parcels per ha of field        jump +0.104  [-0.134, +0.342]  n=174,724  munis=138 (50 eq / 88 single)
+== Bandwidths ==
+H1 log parcel area, 5 km               jump -0.058  [-0.234, +0.118]  n=199,494  munis=122 (47 eq / 75 single)
+H3 log field area, 5 km                jump -0.016  [-0.120, +0.088]  n=117,977  munis=122 (47 eq / 75 single)
+H4 parcels per ha, 5 km                jump +0.040  [-0.235, +0.316]  n=117,977  munis=122 (47 eq / 75 single)
+H1 log parcel area, 20 km              jump -0.106  [-0.243, +0.032]  n=366,043  munis=160 (53 eq / 107 single)
+H3 log field area, 20 km               jump -0.071  [-0.152, +0.010]  n=222,650  munis=166 (53 eq / 113 single)
+H4 parcels per ha, 20 km               jump +0.179  [-0.040, +0.398]  n=219,755  munis=160 (53 eq / 107 single)
+H3 stat {'est': 0.013677067061682369, 'lo': -0.06595818045216256, 'hi': 0.08151123920019569, 'reps': 2000}
+== K1 placebo borders (log parcel area) ==
+K1 placebo at +10 km (bw 10)           jump +0.006  [-0.125, +0.138]  n=152,850  munis=53 (53 eq / 0 single)
+K1 placebo at -10 km (bw 10)           jump +0.097  [-0.027, +0.221]  n=213,193  munis=107 (0 eq / 107 single)
+K1 placebo at +15 km (bw 5)            jump +0.109  [-0.056, +0.274]  n=20,472  munis=13 (13 eq / 0 single)
+K1 placebo at -15 km (bw 5)            jump -0.014  [-0.151, +0.122]  n=51,656  munis=54 (0 eq / 54 single)
+== K2 terrain ==
+K2 H1 with slope control               jump -0.091  [-0.245, +0.064]  n=293,915  munis=138 (50 eq / 88 single)
+K2 slope itself                        jump -0.207  [-0.732, +0.318]  n=293,915  munis=138 (50 eq / 88 single)
+== K3 urban leakage ==
+K3 H1 away from buildings (>500 m)     jump -0.034  [-0.305, +0.237]  n=21,649  munis=122 (47 eq / 75 single)
+== Exploratory (not pre-registered) ==
+E all parcels log area                 jump +0.056  [-0.059, +0.171]  n=2,219,175  munis=138 (50 eq / 88 single)
+E field elongation                     jump +0.047  [-0.306, +0.399]  n=174,766  munis=139 (50 eq / 89 single)
+E H4 with slope                        jump +0.102  [-0.137, +0.342]  n=174,724  munis=138 (50 eq / 88 single)

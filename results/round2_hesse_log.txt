@@ -1,0 +1,24 @@
+Hesse parcels in band: 3426042 agricultural: 1245715 slope missing: 0
+== Hypotheses, 10 km ==
+H1 log parcel area                     jump -0.072  [-0.189, +0.044]  n=1,013,504  munis=317 (139 eq / 178 single)
+H2 parcel elongation                   jump +0.246  [-0.363, +0.856]  n=1,013,504  munis=317 (139 eq / 178 single)
+== Bandwidths ==
+H1 log parcel area, 5 km               jump -0.115  [-0.235, +0.006]  n=738,848  munis=271 (125 eq / 146 single)
+H1 log parcel area, 20 km              jump -0.075  [-0.188, +0.037]  n=1,245,715  munis=364 (142 eq / 222 single)
+== K1 placebo borders (log parcel area) ==
+K1 placebo at +10 km (bw 10)           jump -0.028  [-0.190, +0.133]  n=601,363  munis=142 (142 eq / 0 single)
+K1 placebo at -10 km (bw 10)           jump +0.035  [-0.062, +0.133]  n=644,352  munis=222 (0 eq / 222 single)
+K1 placebo at +15 km (bw 5)            jump -0.012  [-0.223, +0.198]  n=75,014  munis=23 (23 eq / 0 single)
+K1 placebo at -15 km (bw 5)            jump -0.030  [-0.137, +0.076]  n=157,197  munis=106 (0 eq / 106 single)
+== K2 terrain ==
+K2 H1 with slope control               jump -0.068  [-0.181, +0.045]  n=1,013,504  munis=317 (139 eq / 178 single)
+K2 slope itself                        jump +0.113  [-0.362, +0.588]  n=1,013,504  munis=317 (139 eq / 178 single)
+== K3 away from settlement land use (>500 m) ==
+K3 H1 away from settlements            jump -0.047  [-0.206, +0.112]  n=88,652  munis=299 (132 eq / 167 single)
+== Pipeline check: planted effects ==
+planted -0.357                         jump -0.429  [-0.546, -0.313]  n=1,013,504  munis=317 (139 eq / 178 single)
+planted -0.105                         jump -0.177  [-0.294, -0.061]  n=1,013,504  munis=317 (139 eq / 178 single)
+== Exploratory (not pre-registered) ==
+E all parcels log area                 jump +0.003  [-0.071, +0.077]  n=2,791,254  munis=319 (139 eq / 180 single)
+raw geometric-mean ratio eq/single within 2 km: 0.799
+raw geometric-mean ratio eq/single within 10 km: 0.619
